@@ -1,0 +1,47 @@
+{
+  "name": "nuxt-app",
+  "type": "module",
+  "private": true,
+  "packageManager": "pnpm@10.13.1",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxt/eslint": "1.10.0",
+    "@nuxt/image": "1.11.0",
+    "@nuxt/scripts": "0.11.10",
+    "@nuxt/ui": "4.1.0",
+    "@nuxtjs/i18n": "^10.1.2",
+    "@pinia/nuxt": "^0.11.2",
+    "@tailwindcss/vite": "^4.1.16",
+    "@tresjs/cientos": "^5.1.0",
+    "@tresjs/nuxt": "5.1.0",
+    "@tresjs/post-processing": "^3.1.0",
+    "@unhead/vue": "^2.0.19",
+    "@vite-pwa/nuxt": "^1.0.7",
+    "@vueuse/core": "^14.0.0",
+    "@vueuse/nuxt": "^14.0.0",
+    "better-sqlite3": "^12.4.1",
+    "nuxt": "^4.2.0",
+    "pinia": "^3.0.3",
+    "pinia-plugin-persistedstate": "^4.5.0",
+    "tailwindcss": "^4.1.16",
+    "three": "^0.180.0",
+    "unstorage": "^1.17.1",
+    "vue": "^3.5.22",
+    "vue-router": "^4.6.3"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^6.1.0",
+    "@iconify-json/lucide": "^1.2.71",
+    "@iconify-json/simple-icons": "^1.2.56",
+    "@nuxt/eslint-config": "^1.10.0",
+    "@types/three": "^0.180.0",
+    "eslint": "^9.38.0",
+    "typescript": "^5.9.3"
+  }
+}

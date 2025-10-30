@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@import "~/assets/css/theme.css";
+
+@import "~/assets/css/font.css";
+@import "~/assets/css/base.css";
+@import "~/assets/css/transitions.css";
+@import "~/assets/css/components/button.css";
